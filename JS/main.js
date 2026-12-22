@@ -211,9 +211,10 @@ form.addEventListener("submit", async (evento) => {
 
         console.log(`Nombre del jugador: ${player.cuentaNombre}`);
         console.log(`Ultima actualizacion de datos: ${player.ultimaModificacion}\n`);
+        
 
     } catch (error) {
-        contenedorJugador.innerHTML = `<p style="color: #ff4d4d;">${error.message}</p>`;
+        contenedorJugador.innerHTML = `<p class="error-message">Las estadísticas de ${namePlayer} estan marcadas como privadas</p>`;
     }
 });
 
