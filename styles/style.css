@@ -16,8 +16,8 @@
     --fn-text-secondary: #94a3b8;
     --fn-text-muted: #64748b;
 
-    --font-heading: 'Luckiest Guy', cursive, sans-serif;
-    --font-ui: 'Rajdhani', sans-serif;
+    --font-heading: "Anton", sans-serif, font-weight: 400;
+    --font-ui: "Open Sans", sans-serif;
 }
 
 * {

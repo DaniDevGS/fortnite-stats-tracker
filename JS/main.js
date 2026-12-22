@@ -79,7 +79,7 @@ function mostrarJugadoresFavoritos(listaJugadoresFavoritos) {
 
                 <div class="info-jugador">
                     <h2 id="jugador-nombre">${player.cuentaNombre}</h2>
-                    <p id="jugador-pb">Nivel del Pase de Batalla: ${player.nivelPaseBatalla}</p>
+                    <p id="jugador-pb"><strong>Nivel:</strong> ${player.nivelPaseBatalla}</p>
                     <div class="stats-mini">
                         <span id="tiempo-jugado">${player.horasJugadas}</span>
                         <span id="player-tasawins">Tasa de Victorias: ${player.tasaVictorias}%</span>
@@ -133,7 +133,7 @@ function mostrarStatsJugador(player) {
 
             <div class="info-jugador">
                 <h2 id="jugador-nombre">${player.cuentaNombre}</h2>
-                <p id="jugador-pb">Nivel del Pase de Batalla: ${player.nivelPaseBatalla}</p>
+                <p id="jugador-pb"><strong>Nivel:</strong> ${player.nivelPaseBatalla}</p>
                 <div class="stats-mini">
                     <span id="tiempo-jugado">${player.horasJugadas}</span>
                     <span id="player-tasawins">Tasa de Victorias: ${player.tasaVictorias}%</span>
